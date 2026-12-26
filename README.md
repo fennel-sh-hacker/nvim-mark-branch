@@ -1,0 +1,1 @@
+Pairs a bookmark sync file path with the active Neovim statusline git branch, returning compact JSON even when given an empty file.
