@@ -1,0 +1,5 @@
+# local ignores - fennel-sh-hacker
+Thumbs.db
+.idea/
+lazy-lock.json
+.DS_Store
